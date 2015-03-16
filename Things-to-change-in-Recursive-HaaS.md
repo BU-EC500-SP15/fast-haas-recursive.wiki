@@ -1,6 +1,7 @@
 Usage: /home/sahil/git/haas/.venv/bin/haas <command> <arguments...> 
 Where <command> is one of:
-**** Following calls need to be changed to CAll BASE HAAS ****
+
+# **** Following calls need to be changed to CAll BASE HAAS ****
   headnode_connect_network <headnode> <nic> <network>
       Connect <headnode> to <network> on given <nic>
   headnode_create <headnode> <project> <base_img>
@@ -18,7 +19,7 @@ Where <command> is one of:
   headnode_stop <headnode>
       Stop <headnode>
 
- **** END OF SECTION **** 
+# **** END OF SECTION **** 
 
 
   help <commands...>
@@ -34,7 +35,7 @@ Where <command> is one of:
   list_project_nodes <project>
       List all nodes attached to a <project>
 
- **** Following calls need to be changed to CAll BASE HAAS ****
+# **** Following calls need to be changed to CAll BASE HAAS ****
 
   network_create <network> <creator> <access> <net_id>
       Create a link-layer <network>.  See docs/networks.md for details
@@ -43,24 +44,24 @@ Where <command> is one of:
   network_delete <network>
       Delete a <network>
 
- **** END OF SECTION **** 
+# **** END OF SECTION **** 
 
 
- **** Following calls need to be changed to CAll BASE HAAS ****
+# **** Following calls need to be changed to CAll BASE HAAS ****
   node_connect_network <node> <nic> <network>
       Connect <node> to <network> on given <nic>
 
-##  node_delete <node> 				# ** No need to change anything 
+  node_delete <node> -- ** No need to change anything 
       Delete <node>
-##   node_delete_nic <node> <nic> 	# ** No need to change anything 
+  node_delete_nic <node> <nic> 	-- ** No need to change anything 
       Delete a <nic> on a <node>
   node_detach_network <node> <nic>
       Detach <node> from the network on given <nic>
   node_power_cycle <node>
       Power cycle <node>
-##  node_register <node> <ipmi_host> <ipmi_user> <ipmi_pass>						# ** No need to change anything 
+  node_register <node> <ipmi_host> <ipmi_user> <ipmi_pass> -- ** No need to change anything 
       Register a node named <node>, with the given ipmi host/user/password 		
-##  node_register_nic <node> <nic> <macaddr>										# ** No need to change anything 
+  node_register_nic <node> <nic> <macaddr>	-- ** No need to change anything 
       Register existence of a <nic> with the given <macaddr> on the given <node> 	
 
 # **** END OF SECTION ****
