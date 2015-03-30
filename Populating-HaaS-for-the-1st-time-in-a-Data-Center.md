@@ -45,23 +45,24 @@ eg: Lets say a switch has 16 ports,  we are registering first 10 ports with HaaS
 	`....` <br>
 	`haas port_register 10` <br>
 
-** 4 ** 
-Connecting ports on the switch to nics on the nodes.
+### Connecting Servers via switch:
+Connecting ports on the switch to nics on the nodes.  <br>
 Connect switch port 08 to nic eth0 of node08
 
-	haas port_connect_nic 08 node08 eth0
+`haas port_connect_nic 08 node08 eth0`
 
-** 5 ** 
-Creating Users in HaaS
+### Creating Users in HaaS:
+    The only dependency this step has is that 'users' should be created before the project that they will belong to. <br>
+`haas user_create user04 password`
+### Creating Projects:
+    A project is a logical division of group of servers assigned to a client. <br>
 
-	haas user_create user04 password
-
-	# create group -- functionality does not exist
-
-** 6 **
- Creating Networks (Ask Jason for clarification)
+### Assigning Users and Nodes to a project:
+    User can manage nodes and network pertaining to their project only. <br>
+### Creating Networks:
+    Networks can be made in more than one way and how it si makig 
 	There are two ways of creating networks.
-	1. --HaaS admin can create a network 
+<br>	1. `haaS admin can create a network `
 			and assign it to a project as given below
 
 	haas network_create net01 admin Test ""
