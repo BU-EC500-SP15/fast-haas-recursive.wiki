@@ -38,13 +38,13 @@ To control networks, HaaS needs to know the ports.
 Inserting info related to ports that HaaS can control.
 
 eg: Lets say a switch has 16 ports,  we are registering first 10 ports with HaaS. 
-`
-	haas port_register 01
-	haas port_register 02
-	....
-	....
-	haas port_register 10
-`
+
+`	haas port_register 01` <br>
+	`haas port_register 02` <br>
+	`....`<br>
+	`....` <br>
+	`haas port_register 10` <br>
+
 ** 4 ** 
 Connecting ports on the switch to nics on the nodes.
 Connect switch port 08 to nic eth0 of node08
