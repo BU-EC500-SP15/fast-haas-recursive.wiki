@@ -59,19 +59,19 @@ Connect switch port 08 to nic eth0 of node08
 
 ### Assigning Users and Nodes to a project:
     User can manage nodes and network pertaining to their project only. <br>
+
 ### Creating Networks:
     Networks can be made in more than one way and how it si makig 
 	There are two ways of creating networks.
-<br>	1. `haaS admin can create a network `
-			and assign it to a project as given below
+<br>	1. haaS admin can create a network and assign it to a project as given below
+` haas network_create net01 admin Test `
+	2. -- User belonging to a project can create a network limited to the project and its nodes. 
 
-	haas network_create net01 admin Test ""
-	2. -- User belonging to a project can create
-			a network limited to the project and its nodes. 
+Networks can be created by admin and assigned to a project.
+Admin can also create networks that all nodes across all projects can access (administration or public network) 
+Networks created by users within their own project. 
 
-At what point do we create networks.
-What do each of this calls do
-
+## Document editing in progress from here on:
 network_create <network> <creator> <access> <net_id>
       Create a link-layer <network>.  See docs/networks.md for details
   network_create_simple <network> <project>
