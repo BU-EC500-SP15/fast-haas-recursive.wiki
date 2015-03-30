@@ -23,6 +23,146 @@ Following commands will help you populate the HaaS with information regarding se
 Introduce these nodes into HaaS using the command "node_register" <br>
 `haas node_register node01 ipmi01 user01 password`
 
+### Registering nic-cards:
+Once the nodes are registered, register each nic available on the nodes by registering their mac addresses. <br>
+eg: 
+Hostname	: node01 <br>
+nic interface	: eth0 <br>
+Mac address	: nn:11:aa:bb:cc:dd <br>
+
+Registering mac address of one of the nics on the machines:
+say eth0 and some mac address: nn11aabbccdd
+	haas node_register_nic node01 eth0 nn11aabbccdd
+
+** 3 **
+For connecting nodes we need a network. That means a switch.
+To control networks, HaaS needs to know the ports.
+
+Inserting info related to ports that HaaS can control.
+
+eg: Lets say a switch has 16 ports, 
+we are registering first 10 ports with HaaS. 
+
+	haas port_register 01
+	haas port_register 02
+	....
+	....
+	haas port_register 10
+
+** 4 ** 
+Connecting ports on the switch to nics on the nodes.
+Connect switch port 08 to nic eth0 of node08
+
+	haas port_connect_nic 08 node08 eth0
+
+** 5 ** 
+Creating Users in HaaS
+
+	haas user_create user04 password
+
+	# create group -- functionality does not exist
+
+** 6 **
+ Creating Networks (Ask Jason for clarification)
+	There are two ways of creating networks.
+	1. --HaaS admin can create a network 
+			and assign it to a project as given below
+
+	haas network_create net01 admin Test ""
+	2. -- User belonging to a project can create
+			a network limited to the project and its nodes. 
+
+At what point do we create networks.
+What do each of this calls do
+
+network_create <network> <creator> <access> <net_id>
+      Create a link-layer <network>.  See docs/networks.md for details
+  network_create_simple <network> <project>
+      Create <network> owned by project.  Specific case of network_create
+  network_delete <network>
+      Delete a <network>
+
+
+** 7 **
+Create new Project under HaaS
+	haas project_create proj04
+
+** 8 ** 
+Assign an already created user to project
+	haas project_add_user proj03 user03
+
+** 9 **
+ ?? create network ?? how to do when to do. 
+As explained in docs/networks.md
+network_create <network> <creator> <access> <net_id>
+Networks in the HaaS have three fields:
+
+    'creator' represents what project created it; or 'admin' if it was administrator-created. 
+	If there are still networks created by a project, then that project cannot be deleted. 
+	Only the creator has the ability to delete a network.
+
+    'access' represents which project's nodes can access it, or '' (the empty string) if all projects' nodes can. 
+	This will eventually be extended into a ACL-style approach.
+
+    'allocated' represents whether the underlying network ID was taken from the network driver's allocation pool. 
+	(The other option is that it was manually specified by an administrator.) 
+	This is important for network deletion.
+
+    The command line tool's network_create treats an empty string to mean that 
+	the network should be allocated; any other argument is treated as a network ID.
+
+
+** 10 ** 
+assign nodes to project
+	haas project_connect_node proj01 node03
+
+** 11 ** 
+?? Where will this come in the work flow. ?? who does this and when ??
+connects nics to the network
+
+
+** 12 **
+Create head-node:
+Every project needs a headnode.
+Creating a headnode needs three arguments
+1. project name (must be created already)
+2. headnode name (any string)
+3. image of an OS (exact name as specified in haas.cfg)
+
+	haas headnode_create headnode01 proj01 img1
+
+ 
+
+
+create head-node nics
+connect head-node to nics
+
+Connect head-node to network
+
+start the head-node
+
+login to the head-node
+
+
+
+Listing free nodes available under HaaS
+
+#haas list_free_nodes
+
+
+
+Create a project in HaaS:
+
+# haas project_create <project name> : Creates a new project
+
+Assigning nodes to the project:
+# haas project_connect_node <node name> #Takes only one node as an argument
+Repeat for every node you wish to include in the project. 
+
+
+
+
+
 
 
 ### 
