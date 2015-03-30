@@ -18,3 +18,14 @@ headnode_delete_hnic
 * The rHaaS project name is pulled from the database and appended to the headnode and hnic labels when calling base HaaS, in case someone else has already used those names in base HaaS.
 
 ***
+
+headnode_start
+headnode_stop
+
+* powers on/off headnode locally, then at base haas if the configuration is recursive
+
+***
+
+show_headnode
+
+* if the configuration is recursive, stdout at base haas is read.  The output is make into a dictionary, the vncport is extracted, and used is used as the parameter for 'vncport'.
