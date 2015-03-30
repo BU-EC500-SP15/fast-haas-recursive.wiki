@@ -24,31 +24,27 @@ Introduce these nodes into HaaS using the command "node_register" <br>
 `haas node_register node01 ipmi01 user01 password`
 
 ### Registering nic-cards:
-Once the nodes are registered, register each nic available on the nodes by registering their mac addresses. <br>
-eg: 
+Once the nodes are registered, register each nic available on the nodes by registering their mac addresses. For example, <br>
 Hostname	: node01 <br>
 nic interface	: eth0 <br>
 Mac address	: nn:11:aa:bb:cc:dd <br>
 
-Registering mac address of one of the nics on the machines:
-say eth0 and some mac address: nn11aabbccdd
-	haas node_register_nic node01 eth0 nn11aabbccdd
+`haas node_register_nic node01 eth0 nn11aabbccdd`
 
-** 3 **
+### Connecting nodes to a network:
 For connecting nodes we need a network. That means a switch.
 To control networks, HaaS needs to know the ports.
 
 Inserting info related to ports that HaaS can control.
 
-eg: Lets say a switch has 16 ports, 
-we are registering first 10 ports with HaaS. 
-
+eg: Lets say a switch has 16 ports,  we are registering first 10 ports with HaaS. 
+`
 	haas port_register 01
 	haas port_register 02
 	....
 	....
 	haas port_register 10
-
+`
 ** 4 ** 
 Connecting ports on the switch to nics on the nodes.
 Connect switch port 08 to nic eth0 of node08
