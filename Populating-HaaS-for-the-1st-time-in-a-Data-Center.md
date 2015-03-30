@@ -17,12 +17,13 @@ As an example we will populate HaaS with 10 nodes with following information:
 *  **ipmi user**     :  user01; user02; user03;.... ;user10
 *  **ipmi password** : 'password' for all nodes. 
 
+Following commands will help you populate the HaaS with information regarding servers and switches in your enviornment. <br>
+
 ### Adding nodes to HaaS:
 Introduce these nodes into HaaS using the command "node_register" <br>
 `haas node_register node01 ipmi01 user01 password`
 
 
-Following commands will help you populate the HaaS with information regarding servers and switches in your enviornment.
 
 ### 
 
