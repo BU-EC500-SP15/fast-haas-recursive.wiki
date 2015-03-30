@@ -19,8 +19,8 @@ headnode_delete_hnic
 
 ***
 
-headnode_start
-headnode_stop
+headnode_start    
+headnode_stop   
 
 * powers on/off headnode locally, then at base haas if the configuration is recursive
 
