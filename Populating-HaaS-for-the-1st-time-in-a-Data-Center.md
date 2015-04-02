@@ -32,7 +32,7 @@ Mac address	: nn:11:aa:bb:cc:dd <br>
 `haas node_register_nic node01 eth0 nn11aabbccdd`
 
 ### Connecting nodes to a network:
-For connecting nodes we need a network. That means a switch.
+For connecting nodes we need a network. That means a interacting with the switch.
 To control networks, HaaS needs to know the ports.
 
 Inserting info related to ports that HaaS can control.
@@ -61,7 +61,7 @@ Connect switch port 08 to nic eth0 of node08
     User can manage nodes and network pertaining to their project only. <br>
 
 ### Creating Networks:
-    Networks can be made in more than one way and how it si makig 
+    Networks can be made in more than one way.
 	There are two ways of creating networks.
 <br>	1. haaS admin can create a network and assign it to a project as given below
 ` haas network_create net01 admin Test `
