@@ -70,9 +70,9 @@ User can manage nodes and network pertaining to their project only. <br>
 Networks can be made in more than one way.
 	
 There are two ways of creating networks.
-<br>	1. haaS admin can create a network and assign it to a project as given below <br>
+<br>	1. "haaS admin" can create a network and assign it to a project as given below <br>
 ` haas network_create net01 admin Test `
-<br>	2. -- User belonging to a project can create a network limited to the project and its nodes. 
+<br>	2. User belonging to a project can create a network limited to the project and its nodes. 
 
 Networks can be created by admin and assigned to a project.
 Admin can also create networks that all nodes across all projects can access (administration or public network) 
