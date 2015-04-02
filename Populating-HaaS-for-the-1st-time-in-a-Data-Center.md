@@ -62,7 +62,8 @@ Connect switch port 08 to nic eth0 of node08
 
 ### Creating Networks:
     Networks can be made in more than one way.
-	There are two ways of creating networks.
+	
+There are two ways of creating networks.
 <br>	1. haaS admin can create a network and assign it to a project as given below
 ` haas network_create net01 admin Test `
 	2. -- User belonging to a project can create a network limited to the project and its nodes. 
