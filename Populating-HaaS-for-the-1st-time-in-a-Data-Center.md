@@ -89,8 +89,7 @@ Assign an already created user to project
 	haas project_add_user proj03 user03
 
 ** 9 **
- ?? create network ?? how to do when to do. 
-As explained in docs/networks.md
+### As explained in docs/networks.md
 network_create <network> <creator> <access> <net_id>
 Networks in the HaaS have three fields:
 
