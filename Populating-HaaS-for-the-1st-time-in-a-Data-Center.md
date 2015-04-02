@@ -52,21 +52,27 @@ Connect switch port 08 to nic eth0 of node08
 `haas port_connect_nic 08 node08 eth0`
 
 ### Creating Users in HaaS:
-    The only dependency this step has is that 'users' should be created before the project that they will belong to. <br>
+    
+The only dependency this step has is that 'users' should be created before the project that they will belong to. <br>
+
 `haas user_create user04 password`
+
 ### Creating Projects:
-    A project is a logical division of group of servers assigned to a client. <br>
+    
+A project is a logical division of group of servers assigned to a client. <br>
 
 ### Assigning Users and Nodes to a project:
-    User can manage nodes and network pertaining to their project only. <br>
+    
+User can manage nodes and network pertaining to their project only. <br>
 
 ### Creating Networks:
-    Networks can be made in more than one way.
+    
+Networks can be made in more than one way.
 	
 There are two ways of creating networks.
-<br>	1. haaS admin can create a network and assign it to a project as given below
+<br>	1. haaS admin can create a network and assign it to a project as given below <br>
 ` haas network_create net01 admin Test `
-	2. -- User belonging to a project can create a network limited to the project and its nodes. 
+<br>	2. -- User belonging to a project can create a network limited to the project and its nodes. 
 
 Networks can be created by admin and assigned to a project.
 Admin can also create networks that all nodes across all projects can access (administration or public network) 
