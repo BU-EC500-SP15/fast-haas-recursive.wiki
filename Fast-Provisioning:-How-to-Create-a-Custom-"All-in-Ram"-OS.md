@@ -18,7 +18,10 @@
 5. Fetching the kernel and building the rootfs:    
 First time this may take a long time based on the memory available to your VM or physical machine. 
 Make sure you have internet connection available.    
-To start the building process: `debirf make rescue`
+To start the building process: `debirf make rescue`   
+Go for a coffee;  or whatever you wish to do for next 20 min. 
+6. Now you can see the following files in the directory `rescue`:   
+
 
 
  
