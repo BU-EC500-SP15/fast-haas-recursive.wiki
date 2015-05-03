@@ -6,7 +6,7 @@
 * For the purpose of this document, all directories are being created under `/home/sahil/`
 
 ### **PROCEDURE:**
-1. Install a vanilla Debian system. We will be using a VM in virtual box for the following procedure. Instructions for installing it out of the scope of the document.
+1. Install a vanilla Debian system. We will be using a VM in virtual box for the following procedure. Instructions for installing it is out of the scope of this document.
 
 2. Log into the system and install debirf:    `apt-get install debirf`
 3. Create a directory where you will build the new OS: `mkdir newOS` and `mkdir newOS/rescue`
@@ -15,11 +15,11 @@
     
 **For all the subsequent steps you have to be root.**
 
+5. Fetching the kernel and building the rootfs:    
+First time this may take a long time based on the memory available to your VM or physical machine. 
+Make sure you have internet connection available.    
+To start the building process: `debirf make rescue`
 
-
-
-
-5. 
 
  
 
