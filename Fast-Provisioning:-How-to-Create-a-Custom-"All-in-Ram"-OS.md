@@ -11,16 +11,17 @@
 2. Log into the system and install debirf:    `apt-get install debirf`
 3. Create a directory where you will build the new OS: `mkdir newOS` and `mkdir newOS/rescue`
 4. Debirf comes with three profiles configurations: ` 1.) minimal 2.) rescue and 3.) xkiosk`. For our example we will use the `rescue` configuration.Copying the configuration in the folder `rescue` under `newOS`:     
-`cd rescue; tar xzf /usr/share/doc/debirf/example-profiles/rescue.tgz`    
+`root@virdebian: cd rescue; tar xzf /usr/share/doc/debirf/example-profiles/rescue.tgz`    
     
-**For all the subsequent steps you have to be root.**
-
-5. Fetching the kernel and building the rootfs:    
+**For all the subsequent steps you have to be root.**   
+**5. Creating a new OS:** Fetching the kernel and building the rootfs    
 First time this may take a long time based on the memory available to your VM or physical machine. 
 Make sure you have internet connection available.    
-To start the building process: `debirf make rescue`   
-Go for a coffee;  or whatever you wish to do for next 20 min. 
-6. Now you can see the following files in the directory `rescue`:    
+   
+To start the building process: `root@virdebian: debirf make rescue`   
+Go for a coffee;  or whatever you wish to do for next 20 min.    
+   
+Now you can see the following files in the directory `rescue`:    
 
 ` root@virdebian:/home/sahil/debirf/rrescue# ls -l`
 ```
@@ -37,7 +38,9 @@ drwxr-xr-x 22 root root      4096 May  2 18:25 root
 * File: `rootfs.cgz` located inside `nest` is the root file system
 * Directory: Contents of `root` are used to create `rootfs.cgz`
 * File: `debirf-rescue_jessie_3.16.0-4-amd64.cgz` is the rootFS   
-* File: `vmlinuz-3.16.0-4-amd64` is the linux kernel based on debian   
+* File: `vmlinuz-3.16.0-4-amd64` is the linux kernel based on debian      
+
+**6. Adding Customization:**  
 
 
 
