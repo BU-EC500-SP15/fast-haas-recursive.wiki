@@ -20,7 +20,25 @@ First time this may take a long time based on the memory available to your VM or
 Make sure you have internet connection available.    
 To start the building process: `debirf make rescue`   
 Go for a coffee;  or whatever you wish to do for next 20 min. 
-6. Now you can see the following files in the directory `rescue`:   
+6. Now you can see the following files in the directory `rescue`:    
+
+` root@virdebian:/home/sahil/debirf/rrescue# ls -l`
+```
+total 236212    
+-rw-r--r--  1 root root      1447 Sep  7  2012 debirf.conf    
+-rw-r--r--  1 root root 238742291 May  2 18:29 debirf-rescue_jessie_3.16.0-4-amd64.cgz    
+drwxr-xr-x  2 root root      4096 Jun 24  2014 modules    
+drwxr-xr-x  4 root root      4096 May  2 18:25 nest   
+drwxr-xr-x 22 root root      4096 May  2 18:25 root   
+-rw-r--r--  1 root root   3113200 Apr 24 15:02 vmlinuz-3.16.0-4-amd64   
+```
+* Directory: Contents of directory `nest` are used to create the initramfs from which     
+`debirf-rescue_jessie_3.16.0-4-amd64.cgz` is created
+* File: `rootfs.cgz` located inside `nest` is the root file system
+* Directory: Contents of `root` are used to create `rootfs.cgz`
+* File: `debirf-rescue_jessie_3.16.0-4-amd64.cgz` is the rootFS   
+* File: `vmlinuz-3.16.0-4-amd64` is the linux kernel based on debian   
+
 
 
 
