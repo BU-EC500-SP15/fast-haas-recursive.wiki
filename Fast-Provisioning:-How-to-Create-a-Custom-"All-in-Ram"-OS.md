@@ -41,6 +41,25 @@ drwxr-xr-x 22 root root      4096 May  2 18:25 root
 * File: `vmlinuz-3.16.0-4-amd64` is the linux kernel based on debian      
 
 **6. Adding Customization:**  
+Following procedure is same for making any changes to the system. It can be anything from creating a symlink, add user, change password or install a software.
+
+    1. First we chroot into the "root:" directory: root@virdebian: debirf enter rescue
+    2. once inside the root folder, you can make any changes just as you would do it on a regular debian system.
+    3. If you wish to install a gcc compiler: "apt-get install gcc"
+    4. Change user passwd: "passwd sahil"
+    5. Once done, you can exit by the command: "exit"     
+  
+7.Everytime you make changes to the system. You will have to recreate the rootFS: "debirf-rescue_jessie_3.16.0-4-amd64.cgz"      
+Command to recreate the rootFS(as root): `root@virdebian: debirf make -i rescue`
+
+  
+  
+
+You can also bundle the kernel and the rootfs into a bootable iso.   
+for more info  
+[man debirf](http://man.cx/debirf%281%29)  
+[debirf wiki](http://cmrg.fifthhorseman.net/wiki/debirf)
+
 
 
 
