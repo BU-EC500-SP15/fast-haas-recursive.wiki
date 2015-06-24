@@ -97,6 +97,12 @@ network_create <network> <creator> <access> <net_id>
   network_delete <network>
       Delete a <network>
 
+Or if you wish to create a network limited to a project, you can use the following command:
+` haas network_create_simple <network_name> <project_name>`
+
+example: ` haas network_create_simple sahil_net sahil_proj`
+
+
 
 ** 7 **
 Create new Project under HaaS
