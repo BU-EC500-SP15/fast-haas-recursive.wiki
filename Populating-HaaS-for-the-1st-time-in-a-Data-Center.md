@@ -86,22 +86,14 @@ There are two ways of creating networks.
 <br>	2. User belonging to a project can create a network limited to the project and its nodes. 
 
 Networks can be created by admin and assigned to a project.
-Admin can also create networks that all nodes across all projects can access (administration or public network) 
-Networks created by users within their own project. 
+Example: `A command example needed here` <br>
 
-## Document editing in progress from here on:
+Admin can also create networks that all nodes across all projects can access (administration or public network) <br>
+
+Networks created by users within their own project. <br>
+Format: ` haas network_create_simple <network_name> <project_name>` <br>
+Example:` haas network_create_simple sahil_net sahil_proj` <br>
 network_create <network> <creator> <access> <net_id>
-      Create a link-layer <network>.  See docs/networks.md for details
-  network_create_simple <network> <project>
-      Create <network> owned by project.  Specific case of network_create
-  network_delete <network>
-      Delete a <network>
-
-Or if you wish to create a network limited to a project, you can use the following command:
-` haas network_create_simple <network_name> <project_name>`
-
-example: ` haas network_create_simple sahil_net sahil_proj`
-
 
 
 ** 7 **
