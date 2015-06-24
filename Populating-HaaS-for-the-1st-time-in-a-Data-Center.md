@@ -73,7 +73,7 @@ Adding user to a project:
 
 Adding nodes to a project:
 
-`haas project_connect_node sahil_proj cisco-26`
+`haas project_connect_node sahil_proj cisco-26` <br>
 `haas project_connect_node sahil_proj cisco-27`
 
 ### Creating Networks:
