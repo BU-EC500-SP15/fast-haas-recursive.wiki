@@ -67,6 +67,15 @@ A project is a logical division of group of servers assigned to a client. <br>
     
 User can manage nodes and network pertaining to their project only. <br>
 
+Adding user to a project:
+
+`haas project_add_user sahil_proj sahil`
+
+Adding nodes to a project:
+
+`haas project_connect_node sahil_proj cisco-26`
+`haas project_connect_node sahil_proj cisco-27`
+
 ### Creating Networks:
     
 Networks can be made in more than one way.
