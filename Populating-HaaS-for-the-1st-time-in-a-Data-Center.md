@@ -117,7 +117,8 @@ Networks in the HaaS have three fields:
     The command line tool's network_create treats an empty string to mean that 
 	the network should be allocated; any other argument is treated as a network ID.
 
-** Work is progress **
+##Work is progress 
+*********************************************************************
 
 
 ** 11 ** 
