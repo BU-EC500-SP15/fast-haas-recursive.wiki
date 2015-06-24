@@ -68,11 +68,14 @@ A project is a logical division of group of servers assigned to a client. <br>
 User can manage nodes and network pertaining to their project only. <br>
 
 Adding user to a project:
-
+`haas project_add_user proj03 user03` <br>
 `haas project_add_user sahil_proj sahil`
 
-Adding nodes to a project:
+### Assigning nodes to the project:
+`haas project_connect_node <node name>`  Takes only one node as an argument. <br>
+Repeat for every node you wish to include in the project. 
 
+Example:<br>
 `haas project_connect_node sahil_proj cisco-26` <br>
 `haas project_connect_node sahil_proj cisco-27`
 
@@ -95,15 +98,6 @@ Format: ` haas network_create_simple <network_name> <project_name>` <br>
 Example:` haas network_create_simple sahil_net sahil_proj` <br>
 network_create <network> <creator> <access> <net_id>
 
-
-** 7 **
-Create new Project under HaaS
-	haas project_create proj04
-
-** 8 ** 
-Assign an already created user to project
-	haas project_add_user proj03 user03
-
 ** 9 **
 ### As explained in docs/networks.md
 network_create <network> <creator> <access> <net_id>
@@ -123,10 +117,8 @@ Networks in the HaaS have three fields:
     The command line tool's network_create treats an empty string to mean that 
 	the network should be allocated; any other argument is treated as a network ID.
 
+** Work is progress **
 
-** 10 ** 
-assign nodes to project
-	haas project_connect_node proj01 node03
 
 ** 11 ** 
 ?? Where will this come in the work flow. ?? who does this and when ??
@@ -167,9 +159,6 @@ Create a project in HaaS:
 
 # haas project_create <project name> : Creates a new project
 
-Assigning nodes to the project:
-# haas project_connect_node <node name> #Takes only one node as an argument
-Repeat for every node you wish to include in the project. 
 
 
 
@@ -178,4 +167,3 @@ Repeat for every node you wish to include in the project.
 
 
 ### 
-
