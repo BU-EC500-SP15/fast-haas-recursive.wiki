@@ -61,6 +61,8 @@ The only dependency this step has is that 'users' should be created before the p
     
 A project is a logical division of group of servers assigned to a client. <br>
 
+`haas project_create sahil_proj`
+
 ### Assigning Users and Nodes to a project:
     
 User can manage nodes and network pertaining to their project only. <br>
